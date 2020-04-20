@@ -6,6 +6,11 @@ To report a bug please open a new issue [here](https://github.com/lenosisnickerb
 * does it happen every time or just once-in-a-while:
 * did this work before and stopped working: 
 * if it stopped working, what changed? updated csgosl? updated csgo server?
+* do you have sourcemod enabled?
+* if sourcemod is enabled
+  * does it help to disable sourcemod?
+  * do you have any mods enabled? which? 
+* do you have any mods that you have installed yourself?
 * screen dump:
 * console output:
 
