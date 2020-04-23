@@ -23,6 +23,12 @@ An example:
 * describe problem: I start csgosl, select the Server tab, enter "23:00" in the restartserverat field. I then select SaveAll and RestartServer. When the server has restarted I wait until 23:00 but the csgo server is not restarted.
 * does it happen every time or just once-in-a-while: every time
 * did this work before and stopped working: stopped working after upgrading csgosl to X.Y
+if it stopped working, what changed? updated csgosl? updated csgo server? : updated csgosl to X.Y
+* do you have sourcemod enabled? no
+* if sourcemod is enabled
+  * does it help to disable sourcemod? : N/A
+  * do you have any mods enabled? which? : N/A
+* do you have any mods that you have installed yourself? : No
 * screen dump: N/A
 * console output: 
 
