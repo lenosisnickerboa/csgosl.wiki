@@ -11,6 +11,7 @@ To report a bug please open a new issue [here](https://github.com/lenosisnickerb
   * does it help to disable sourcemod?
   * do you have any mods enabled? which? 
 * do you have any mods that you have installed yourself?
+* is rcon enabled? If yes, do you use the default port?
 * screen dump:
 * console output:
 
