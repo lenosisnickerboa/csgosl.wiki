@@ -12,6 +12,7 @@ To report a bug please open a new issue [here](https://github.com/lenosisnickerb
   * do you have any mods enabled? which? 
 * do you have any mods that you have installed yourself?
 * is rcon enabled? If yes, do you use the default port?
+* Dou you have more than one csgo server running on your LAN?
 * screen dump:
 * console output:
 
