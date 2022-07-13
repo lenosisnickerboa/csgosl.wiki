@@ -14,4 +14,4 @@ The map will from now on show up under the Maps tab and it will also be selectab
 
 If you host a buggy workshop map which causes the server or connecting clients to crash remove the map folder from /server/csgo/maps/workshop/ and restart csgosl.
 
-You can also **permanently** host a map by heading into the Steam tab, under "Host a workshop map/mapgroup" and enter the same workshop id as described above. The only difference is this map will always be hosted when your server is started, regardless of what you have selected in the Run tab.
+You can also **permanently** host a map by heading into the Steam tab, under "Host a workshop map/mapgroup" and enter the same workshop id as described above. The only difference is this map will always be hosted and updated when your server is started, regardless of what you have selected in the Run tab.
