@@ -7,3 +7,5 @@ Select a map group, e.g. [Best DM collection](http://steamcommunity.com/sharedfi
 Please note the number next to the "id=..." part in the browser address field. Copy and paste this number (538085065 in this example) into the **mapgroup** setting on the Run tab and start the server. That's it! The server will download the maps from the workshop and your connecting friends will automatically download the maps from the workshop when they connect to your server.
 
 The maps will from now on show up under the Maps tab and they will also be selectable when you create your own map groups. Also note, once the server has downloaded the maps you don't need to host them using the collection id number any more, your friends will still be automatically download the maps from the workshop.
+
+You can also **permanently** host a mapgroup by heading into the Steam tab, under "Host a workshop map/mapgroup" and enter the same workshop id as described above. The only difference is this mapgroup will always be hosted and updated when your server is started, regardless of what you have selected in the Run tab.
