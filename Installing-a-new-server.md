@@ -25,6 +25,9 @@ The following packages are required on Ubuntu/Minth, install them like this:<br>
 `sudo apt install tcl libtk-img lib32gcc1 lib32stdc++6 net-tools`<br>
 (See [Steamcmd information](https://developer.valvesoftware.com/wiki/SteamCMD#Downloading_SteamCMD) for information about lib32gcc1)
 
+Or, on later ubuntus try:
+`sudo apt install tcl libtk-img lib32gcc-s1 lib32stdc++6 net-tools`<br>
+
 Note: net-tools needed for ifconfig which is used by Steam.
 
 
