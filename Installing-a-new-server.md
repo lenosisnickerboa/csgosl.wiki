@@ -17,6 +17,13 @@ At this point you may get a question from Windows firewall where you need to all
 
 You may also want to create a shortcut to `csgosl.vbs` and place it on your desktop.
 
+If you experience problems with starting/stopping/getting csgo server status, please read [this](https://github.com/lenosisnickerboa/csgosl/issues/337). It seems the command wmic (which csgosl uses internally) is no longer installed by default on windows 11/windows server. As described in this post, it can be installed as an optional feature:
+1. Open Settings by pressing the Windows + I keys together.
+1. Then, chooses apps Then, click Optional features.
+1. Click the Feature display button.
+1. Search for Wmic and check the box next to it and press Next.
+1. Click the Install button.
+
 ## To install on Linux (Ubuntu, Minth, Manjaro):
 
 You may watch the clip above showing the Windows installation. The Linux installation does the same thing using the command line.
