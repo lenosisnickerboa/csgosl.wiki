@@ -3,9 +3,9 @@
 I have successfully executed csgosl on the following platforms:
 
 * Windows (running only)
-  * Windows 7, Windows 10
+  * Windows 7, Windows 10, Windows 11
 * Linux (running and building)
-  * Ubuntu 20.04 19.10, 19.04, 18.04, 17.04, 16.04, 14.04
+  * Ubuntu 22.04, 20.04 19.10, 19.04, 18.04, 17.04, 16.04, 14.04
   * Minth 19+
   * Manjaro 2019+
 
